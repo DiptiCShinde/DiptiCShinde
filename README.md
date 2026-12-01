@@ -1,63 +1,50 @@
 <h1 align="center">Dipti Shinde</h1>
 
 <p align="center">
-  <b>Data Engineering &nbsp;·&nbsp; Data Science &nbsp;·&nbsp; Analytics</b><br>
-  M.Sc. Statistics &nbsp;|&nbsp; Python &nbsp;·&nbsp; SQL &nbsp;·&nbsp; Azure &nbsp;·&nbsp; Pyspark &nbsp;·&nbsp; Databricks &nbsp;·&nbsp; Power BI<br>
+  <b>AI/ML Engineer &nbsp;·&nbsp; AI Developer &nbsp;·&nbsp; Data Scientist</b><br>
+  M.Sc. Statistics &nbsp;|&nbsp; Python &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; GenAI &nbsp;·&nbsp; FastAPI &nbsp;·&nbsp; PySpark<br>
   Pune, India
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dipti-shinde-050763360"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:diptishinde.st@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1F3A5F?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://drive.google.com/file/d/17ILlfDA-b0P8oIFPEp9yFFRhFX9tiAP1/view?usp=drive_link"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-1F3A5F?style=flat" alt="Resume"></a>
+  <a href="https://www.linkedin.com/in/dipti-shinde-050763360"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" height="20" alt="LinkedIn"></a>
+  <a href="mailto:diptishinde.st@gmail.com"><img src="https://img.shields.io/badge/Email-1F3A5F?style=flat&logo=gmail&logoColor=white" height="20" alt="Email"></a>
+  <a href="https://drive.google.com/file/d/17ILlfDA-b0P8oIFPEp9yFFRhFX9tiAP1/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-1F3A5F?style=flat&logo=googledocs&logoColor=white" height="20" alt="Resume"></a>
 </p>
 
 ---
 
-### 👋 About Me
+### About Me
 
-I hold an **M.Sc. in Statistics** and work across the data lifecycle. I use **Python and SQL** to explore, clean, and analyze data; build reliable pipelines on **Azure and Databricks** using **Medallion Architecture**; and apply statistical methods to validate data quality and identify drift. I also use **machine learning** to develop predictive models and create **Power BI** reports that turn analysis into clear, actionable insights.
+I hold an **M.Sc. in Statistics** and build end-to-end **Machine Learning, Generative AI, and Data Engineering** applications. I combine statistical modeling (feature engineering, drift analysis, evaluation metrics) with backend deployment (**FastAPI, Pydantic, SQL**) and scalable pipelines (**PySpark, Azure Databricks, Microsoft Fabric, Delta Lake**), and am currently expanding into **Deep Learning (PyTorch & Neural Networks)**.
 
-* **Previous:** Data Engineer Intern at **Bizmetric** (Automated data reconciliation & validation pipelines).
-* **Open to:** Junior Data Engineer · Data Scientist · BI Analyst roles.
+* **Experience:** Data Engineer Intern at **Bizmetric** (Jan 2026 – Apr 2026) — built Medallion Architecture ETL/ELT pipelines, schema validation, and automated orchestration on Microsoft Fabric & Azure Databricks.
+* **Open to:** AI/ML Engineer · AI / GenAI Developer · Machine Learning Engineer · Data Scientist roles.
 
 ---
 
-### 🛠️ Skills & Technologies
+### Core Stack
 
-| Domain | Tools & Frameworks |
+| Area | Tools & Frameworks |
 | :--- | :--- |
-| **Data Engineering** | PySpark, Azure Databricks, Microsoft Fabric, Delta Lake, ADLS Gen2, Medallion Architecture |
-| **Data Science & Stats** | Hypothesis Testing, KS-Test, Skewness/Kurtosis, Linear Regression, Random Forest, XGBoost, Scikit-Learn |
-| **Analytics & BI** | SQL (Window Functions, CTEs, Joins), Python (Pandas, NumPy), Power BI, Advanced Excel |
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white" alt="PySpark">
-  <img src="https://img.shields.io/badge/Azure_Databricks-FF3621?style=flat&logo=databricks&logoColor=white" alt="Azure Databricks">
-  <img src="https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat" alt="Microsoft Fabric">
-  <img src="https://img.shields.io/badge/Delta_Lake-00ADD4?style=flat" alt="Delta Lake">
-  <img src="https://img.shields.io/badge/SQL-1F3A5F?style=flat" alt="SQL">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-Learn">
-</p>
+| **ML & Statistics** | Scikit-Learn, XGBoost, Statistical Modeling, Hypothesis Testing, Drift Analysis (KS-Test), ROC-AUC / Precision-Recall |
+| **GenAI & Backend** | FastAPI, Pydantic, Groq / LLM APIs, Structured Outputs (JSON Schema), LangChain / LangGraph, RAG, REST APIs, JWT Auth |
+| **Deep Learning** | Neural Networks, PyTorch *(Currently Learning)* |
+| **Data & Cloud** | Python, SQL, PySpark, PostgreSQL, Redis, Azure Databricks, Microsoft Fabric, Azure Data Factory, Delta Lake |
+| **Engineering & Deploy** | Git, GitHub Actions, Pytest, Render, Power BI |
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
-* **[Amazon Sales Lakehouse & Drift Analysis](https://github.com/DiptiCShinde/Amazon_Sales_Analysis)**  
-  End-to-end Medallion pipeline (Bronze $\to$ Silver $\to$ Gold) on **Azure Databricks & Fabric**. Performed statistical drift tests (KS-Test, skewness) between 2022–2023 sales and built regression models to predict revenue trends.
+* **[Supply Chain & Inventory Optimization AI](https://github.com/DiptiCShinde/Supply_Chain_Ai)** *(In Progress)*  
+  Agentic AI supply-chain platform built on M5 retail demand data using **FastAPI, PostgreSQL, Redis**, demand forecasting/anomaly detection, and RAG-grounded procurement recommendations.
 
-* **[Data Quality & Reconciliation Framework](https://github.com/DiptiCShinde/Python_Database_Activities)**  
-  Python class assignments and practice activities covering programming fundamentals, functions, classes, lambda functions, and SQL Server connectivity with pyodbc.
-  
-* **[F1 Racing Analytics Pipeline](https://github.com/DiptiCShinde/F1_Analytics)**                                                                                   Telemetry lakehouse ingestion on Delta Lake & PySpark paired with XGBoost predictive lap modeling.
+* **[Mindwell — Mental Health Risk Prediction Service](https://github.com/DiptiCShinde/Mindwell-Mental-Health-Predictor)** &nbsp;([Live Demo](https://mindwell-mental-health-predictor-1.onrender.com/))  
+  End-to-end ML web service using **Scikit-Learn, FastAPI, and Pydantic** to predict student mental health scores with real-time REST inference deployed on Render.
 
----
+* **[Recipe Book Gen AI — Grounded Nutrition Assistant](https://github.com/DiptiCShinde/Recipe_Book_Gen_AI)**  
+  Full-stack GenAI app (**FastAPI + React + SQLite + JWT**) using **Groq structured JSON Schema outputs** paired with the **USDA FoodData Central API** for grounded per-serving nutrition calculation.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/dipti-shinde-050763360">LinkedIn</a> &nbsp;·&nbsp; 
-  <a href="mailto:diptishinde.st@gmail.com">Email</a> &nbsp;·&nbsp; 
-  <a href="https://drive.google.com/file/d/17ILlfDA-b0P8oIFPEp9yFFRhFX9tiAP1/view?usp=drive_link">Download Résumé</a>
-</p>
+* **[Cardiovascular Disease Risk Prediction Pipeline](https://github.com/DiptiCShinde/cardio-data-analysis)**  
+  Bronze-to-Gold lakehouse preprocessing and **XGBoost** clinical risk classification pipeline evaluated with Precision-Recall and ROC-AUC metrics.
